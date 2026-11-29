@@ -6,7 +6,7 @@ IMPORTANT:
 -->
 
 <div align="center">
-  <img src="Tech Innovation Analytics Animated Banner.gif" alt="Animated technology banner" width="100%" />
+  <img src="Tech Innovation Animated Banner.gif" alt="Animated technology banner" width="100%" />
 
   <h1>Hi 👋, I'm Archana Yadav</h1>
   <h3>Software Developer | Aspiring Software Engineer | Full Stack Developer | System Design</h3>
